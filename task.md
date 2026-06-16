@@ -1,0 +1,27 @@
+# AI Data Analyst Agent — Build Tasks
+
+- [x] Create task.md
+- [x] requirements.txt
+- [x] .env.example
+- [x] README.md
+- [x] config/settings.py
+- [x] core/data_loader.py
+- [x] core/data_profiler.py
+- [x] core/kpi_engine.py
+- [x] core/session_manager.py
+- [x] ai/gemini_agent.py
+- [x] ai/prompt_templates.py
+- [x] ai/insight_engine.py
+- [x] visualizations/chart_factory.py
+- [x] visualizations/auto_viz.py
+- [x] reports/pdf_generator.py
+- [x] reports/excel_generator.py
+- [x] ui/sidebar.py
+- [x] ui/chat_interface.py
+- [x] ui/dashboard.py
+- [x] ui/styles.css
+- [x] app.py
+- [x] All __init__.py files
+- [/] Install dependencies (pip install running...)
+- [ ] Launch app (streamlit run app.py)
+- [ ] Verify app runs successfully

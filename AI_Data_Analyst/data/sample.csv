@@ -1,0 +1,201 @@
+order_id,customer_name,category,product,region,city,customer_segment,sales,quantity,profit,discount,order_date,unit_price
+1001,Carol White,Electronics,Laptop,East,Houston,Consumer,4995.52,4,1237.01,0.0,2024-01-17,1248.88
+1002,Alice Johnson,Electronics,Phone,South,Dallas,Consumer,9147.6,18,1206.05,0.15,2024-10-28,508.2
+1003,Frank Miller,Clothing,Jacket,South,San Antonio,Home Office,635.04,9,71.76,0.1,2024-07-13,70.56
+1004,Alice Johnson,Electronics,Keyboard,East,Phoenix,Home Office,15467.25,15,1573.72,0.15,2024-05-30,1031.15
+1005,Alice Johnson,Appliances,Rice Cooker,Central,Los Angeles,Consumer,4474.4,8,1404.2,0.0,2024-02-21,559.3
+1006,Carol White,Office Supplies,Binder,West,Philadelphia,Home Office,450.36,12,117.85,0.05,2024-12-15,37.53
+1007,Carol White,Electronics,Smartwatch,South,Houston,Home Office,11822.4,15,3045.4,0.05,2024-01-29,788.16
+1008,Bob Smith,Furniture,Chair,East,Phoenix,Corporate,9046.03,7,1246.91,0.1,2024-09-12,1292.29
+1009,David Brown,Office Supplies,Scissors,South,Chicago,Corporate,931.86,18,257.0,0.15,2024-07-23,51.77
+1010,Bob Smith,Clothing,Pants,South,San Diego,Home Office,491.1,2,126.14,0.0,2024-12-14,245.55
+1011,Henry Moore,Office Supplies,Sticky Notes,North,San Antonio,Corporate,501.16,17,135.35,0.0,2024-02-28,29.48
+1012,Grace Wilson,Appliances,Electric Kettle,East,Phoenix,Consumer,2167.86,6,706.34,0.05,2024-04-01,361.31
+1013,David Brown,Appliances,Blender,East,Dallas,Home Office,1559.15,5,366.16,0.0,2024-09-28,311.83
+1014,Bob Smith,Electronics,Smartwatch,East,New York,Corporate,18744.24,12,2846.69,0.05,2024-05-03,1562.02
+1015,Bob Smith,Appliances,Blender,North,San Diego,Home Office,9986.76,18,2645.87,0.0,2024-10-08,554.82
+1016,David Brown,Furniture,Bookshelf,Central,San Antonio,Home Office,19737.54,18,5217.13,0.05,2024-07-23,1096.53
+1017,David Brown,Clothing,Scarf,Central,Los Angeles,Corporate,383.04,8,94.64,0.0,2024-04-27,47.88
+1018,David Brown,Appliances,Air Purifier,North,New York,Consumer,1924.08,3,203.84,0.1,2024-05-01,641.36
+1019,Henry Moore,Clothing,Scarf,South,Chicago,Home Office,1812.72,8,227.43,0.15,2024-02-19,226.59
+1020,Alice Johnson,Office Supplies,Marker Set,West,San Diego,Corporate,58.8,4,15.88,0.1,2024-02-25,14.7
+1021,Carol White,Furniture,Wardrobe,South,San Diego,Home Office,5425.42,14,705.09,0.2,2024-02-08,387.53
+1022,Alice Johnson,Office Supplies,Folders,North,Dallas,Consumer,245.37,3,33.0,0.05,2024-09-05,81.79
+1023,Grace Wilson,Office Supplies,Printer Paper,West,Chicago,Consumer,86.36,1,27.21,0.05,2024-08-20,86.36
+1024,Carol White,Clothing,Coat,Central,San Diego,Home Office,739.06,7,180.92,0.0,2024-10-04,105.58
+1025,Henry Moore,Electronics,Keyboard,North,San Jose,Consumer,27625.85,17,3155.42,0.0,2024-09-17,1625.05
+1026,David Brown,Electronics,Tablet,North,Los Angeles,Home Office,5015.66,13,1166.11,0.05,2024-01-21,385.82
+1027,Frank Miller,Appliances,Blender,West,San Jose,Home Office,1859.76,9,267.26,0.1,2024-07-21,206.64
+1028,Alice Johnson,Furniture,Bookshelf,West,Los Angeles,Corporate,13953.6,15,1650.92,0.0,2024-04-19,930.24
+1029,David Brown,Appliances,Electric Kettle,South,Los Angeles,Corporate,3080.28,12,760.06,0.2,2024-12-26,256.69
+1030,Eve Davis,Clothing,Sneakers,Central,Dallas,Consumer,1059.4,4,175.98,0.0,2024-02-24,264.85
+1031,David Brown,Appliances,Coffee Maker,East,San Jose,Corporate,2268.53,11,487.81,0.05,2024-05-08,206.23
+1032,Alice Johnson,Electronics,Phone,West,New York,Corporate,15347.53,11,2046.99,0.05,2024-08-14,1395.23
+1033,Bob Smith,Appliances,Toaster,Central,Los Angeles,Consumer,2091.35,5,462.32,0.1,2024-03-16,418.27
+1034,Alice Johnson,Office Supplies,Stapler,North,Philadelphia,Corporate,315.36,12,79.91,0.05,2024-06-30,26.28
+1035,David Brown,Appliances,Toaster,Central,Chicago,Home Office,4111.5,6,1317.14,0.0,2024-01-13,685.25
+1036,Eve Davis,Furniture,Table,West,Houston,Home Office,6818.04,6,1333.85,0.0,2024-01-20,1136.34
+1037,Eve Davis,Office Supplies,Printer Paper,South,Philadelphia,Corporate,218.24,8,41.39,0.05,2024-05-22,27.28
+1038,Grace Wilson,Electronics,Headphones,East,Dallas,Home Office,12839.04,18,1654.12,0.0,2024-05-13,713.28
+1039,Grace Wilson,Furniture,Shelf Unit,East,Los Angeles,Consumer,12760.8,12,2401.44,0.1,2024-09-18,1063.4
+1040,Alice Johnson,Electronics,Webcam,Central,Phoenix,Consumer,2836.68,14,514.86,0.05,2024-02-05,202.62
+1041,Eve Davis,Clothing,Sneakers,East,Los Angeles,Home Office,1847.9,17,285.16,0.15,2024-12-22,108.7
+1042,Grace Wilson,Clothing,Gloves,South,San Antonio,Consumer,1107.9,6,212.1,0.05,2024-01-01,184.65
+1043,Frank Miller,Clothing,Shoes,South,San Jose,Corporate,2123.4,15,459.51,0.05,2024-03-27,141.56
+1044,Frank Miller,Electronics,Headphones,Central,San Jose,Home Office,4405.68,3,1122.52,0.05,2024-04-25,1468.56
+1045,Henry Moore,Furniture,Sofa,North,Houston,Consumer,24273.4,20,5190.96,0.0,2024-11-18,1213.67
+1046,David Brown,Appliances,Air Purifier,West,San Antonio,Corporate,2433.8,5,786.52,0.0,2024-02-24,486.76
+1047,Henry Moore,Office Supplies,Printer Paper,South,Dallas,Home Office,106.4,2,22.78,0.0,2024-08-25,53.2
+1048,Grace Wilson,Appliances,Heater,Central,San Diego,Corporate,6416.46,18,1834.55,0.0,2024-08-31,356.47
+1049,Henry Moore,Office Supplies,Binder,South,Phoenix,Home Office,250.24,8,69.66,0.0,2024-04-30,31.28
+1050,Carol White,Clothing,Hat,East,Los Angeles,Home Office,446.75,5,123.57,0.0,2024-02-02,89.35
+1051,Grace Wilson,Office Supplies,Tape,East,San Diego,Home Office,52.06,2,8.73,0.15,2024-10-26,26.03
+1052,Frank Miller,Electronics,Smartwatch,West,New York,Corporate,13678.9,10,2727.19,0.15,2024-10-06,1367.89
+1053,Grace Wilson,Appliances,Air Purifier,West,Phoenix,Consumer,1568.0,16,377.1,0.1,2024-07-26,98.0
+1054,Alice Johnson,Furniture,Filing Cabinet,South,Dallas,Home Office,11621.35,13,1406.03,0.0,2024-08-07,893.95
+1055,Grace Wilson,Furniture,Filing Cabinet,South,Phoenix,Consumer,4647.06,11,771.12,0.1,2024-07-13,422.46
+1056,Alice Johnson,Clothing,Coat,East,San Diego,Consumer,808.56,18,113.56,0.1,2024-02-05,44.92
+1057,Carol White,Electronics,Laptop,South,New York,Consumer,3165.12,8,762.77,0.0,2024-04-21,395.64
+1058,Bob Smith,Office Supplies,Binder,East,San Jose,Consumer,508.62,6,124.44,0.0,2024-06-08,84.77
+1059,Bob Smith,Appliances,Toaster,West,Houston,Home Office,9655.42,19,1150.94,0.05,2024-06-03,508.18
+1060,Grace Wilson,Appliances,Blender,Central,Philadelphia,Consumer,1473.0,12,136.76,0.1,2024-08-03,122.75
+1061,Carol White,Office Supplies,Pen Set,West,San Diego,Corporate,331.1,14,79.89,0.05,2024-10-02,23.65
+1062,Eve Davis,Office Supplies,Scissors,West,San Jose,Home Office,836.11,11,141.91,0.0,2024-08-18,76.01
+1063,Frank Miller,Furniture,Filing Cabinet,Central,San Antonio,Home Office,772.94,1,101.19,0.1,2024-04-18,772.94
+1064,Eve Davis,Clothing,Shoes,East,San Jose,Corporate,621.36,18,71.66,0.05,2024-07-27,34.52
+1065,Henry Moore,Office Supplies,Folders,South,San Diego,Home Office,1071.75,15,186.01,0.0,2024-07-26,71.45
+1066,Frank Miller,Furniture,Bookshelf,Central,San Diego,Corporate,19541.48,14,3305.59,0.1,2024-08-20,1395.82
+1067,David Brown,Clothing,Shoes,East,Los Angeles,Consumer,678.15,11,100.29,0.0,2024-09-04,61.65
+1068,Bob Smith,Clothing,Sneakers,Central,Phoenix,Home Office,738.29,7,96.25,0.1,2024-01-08,105.47
+1069,Eve Davis,Appliances,Coffee Maker,East,New York,Consumer,2377.4,5,238.97,0.2,2024-01-07,475.48
+1070,Frank Miller,Appliances,Electric Kettle,West,San Diego,Corporate,4071.66,6,1296.83,0.05,2024-09-01,678.61
+1071,Alice Johnson,Electronics,Phone,West,Los Angeles,Corporate,2156.3,5,248.47,0.05,2024-05-07,431.26
+1072,David Brown,Electronics,Charger,West,San Jose,Home Office,13423.03,17,1872.12,0.2,2024-10-28,789.59
+1073,Bob Smith,Office Supplies,Binder,Central,New York,Home Office,409.36,7,103.1,0.05,2024-03-21,58.48
+1074,Alice Johnson,Furniture,Sofa,Central,Chicago,Consumer,10060.68,14,1390.91,0.2,2024-04-28,718.62
+1075,Eve Davis,Clothing,Shoes,West,Houston,Consumer,3723.43,19,729.68,0.05,2024-10-05,195.97
+1076,Alice Johnson,Furniture,Sofa,East,Los Angeles,Consumer,6857.16,6,1366.62,0.05,2024-08-27,1142.86
+1077,Henry Moore,Clothing,Coat,East,Dallas,Home Office,779.25,15,251.2,0.0,2024-06-14,51.95
+1078,Alice Johnson,Appliances,Electric Kettle,North,Houston,Consumer,3935.43,9,856.45,0.0,2024-11-29,437.27
+1079,Henry Moore,Office Supplies,Binder,South,San Antonio,Home Office,139.29,3,21.71,0.15,2024-12-09,46.43
+1080,Eve Davis,Electronics,Tablet,East,San Diego,Corporate,18993.39,13,4059.01,0.0,2024-06-10,1461.03
+1081,Alice Johnson,Clothing,Hat,North,Dallas,Corporate,2638.26,18,387.55,0.0,2024-07-04,146.57
+1082,Eve Davis,Appliances,Fan,West,Houston,Consumer,2902.14,18,577.68,0.05,2024-12-23,161.23
+1083,David Brown,Office Supplies,Pen Set,North,San Jose,Home Office,204.48,6,48.68,0.0,2024-02-17,34.08
+1084,Henry Moore,Furniture,Desk,West,Chicago,Consumer,7910.0,10,1532.0,0.05,2024-09-04,791.0
+1085,Grace Wilson,Office Supplies,Printer Paper,West,Chicago,Home Office,570.08,7,180.15,0.0,2024-05-21,81.44
+1086,Eve Davis,Office Supplies,Marker Set,Central,New York,Corporate,749.0,10,189.54,0.2,2024-08-16,74.9
+1087,Grace Wilson,Appliances,Fan,East,Dallas,Corporate,9875.55,15,3238.53,0.05,2024-05-02,658.37
+1088,Frank Miller,Appliances,Toaster,South,New York,Corporate,8275.84,16,1382.41,0.15,2024-12-05,517.24
+1089,Frank Miller,Furniture,Filing Cabinet,North,Dallas,Consumer,4976.0,4,497.31,0.2,2024-08-21,1244.0
+1090,Bob Smith,Electronics,Tablet,West,Chicago,Home Office,22581.76,16,3961.03,0.05,2024-12-20,1411.36
+1091,Grace Wilson,Office Supplies,Pen Set,East,Dallas,Home Office,644.38,11,163.98,0.2,2024-01-19,58.58
+1092,David Brown,Appliances,Blender,South,Phoenix,Home Office,1047.18,3,303.78,0.0,2024-12-26,349.06
+1093,Alice Johnson,Electronics,Speaker,South,Phoenix,Home Office,1405.56,2,243.64,0.0,2024-07-10,702.78
+1094,Carol White,Office Supplies,Stapler,South,San Antonio,Home Office,141.42,6,30.64,0.15,2024-05-03,23.57
+1095,Eve Davis,Office Supplies,Sticky Notes,South,San Diego,Consumer,446.85,15,145.1,0.0,2024-08-26,29.79
+1096,Frank Miller,Clothing,Gloves,South,San Diego,Consumer,2017.61,19,467.46,0.15,2024-08-21,106.19
+1097,David Brown,Clothing,Pants,West,Los Angeles,Corporate,2259.92,13,747.5,0.05,2024-05-31,173.84
+1098,Alice Johnson,Electronics,Webcam,East,San Jose,Consumer,27100.4,20,7567.47,0.05,2024-04-27,1355.02
+1099,Eve Davis,Appliances,Rice Cooker,South,Houston,Home Office,2347.55,5,416.06,0.0,2024-08-13,469.51
+1100,Bob Smith,Electronics,Smartwatch,East,Chicago,Home Office,7064.1,10,864.11,0.15,2024-03-08,706.41
+1101,Carol White,Appliances,Rice Cooker,Central,Phoenix,Home Office,5820.39,9,1591.74,0.2,2024-05-31,646.71
+1102,David Brown,Clothing,Shirt,West,Chicago,Consumer,3534.44,13,389.91,0.1,2024-07-21,271.88
+1103,Frank Miller,Electronics,Headphones,Central,San Diego,Consumer,9954.63,9,1138.59,0.1,2024-04-29,1106.07
+1104,David Brown,Office Supplies,Notebook,Central,Philadelphia,Home Office,177.72,3,46.54,0.2,2024-06-03,59.24
+1105,Eve Davis,Office Supplies,Pen Set,South,New York,Consumer,304.0,16,92.94,0.05,2024-03-10,19.0
+1106,Grace Wilson,Office Supplies,Scissors,East,Dallas,Home Office,1283.07,19,412.32,0.0,2024-12-01,67.53
+1107,Alice Johnson,Electronics,Speaker,Central,Phoenix,Corporate,6441.24,12,1739.85,0.2,2024-07-04,536.77
+1108,Alice Johnson,Electronics,Keyboard,Central,Philadelphia,Home Office,8159.06,13,2751.66,0.0,2024-08-20,627.62
+1109,Frank Miller,Electronics,Monitor,Central,New York,Consumer,13861.36,8,1542.7,0.05,2024-10-10,1732.67
+1110,Carol White,Furniture,Shelf Unit,South,Philadelphia,Consumer,3270.4,20,1134.44,0.0,2024-10-03,163.52
+1111,Carol White,Clothing,Dress,North,New York,Home Office,120.84,1,28.38,0.05,2024-01-09,120.84
+1112,Bob Smith,Furniture,Bookshelf,North,San Antonio,Consumer,2251.62,3,462.66,0.1,2024-02-25,750.54
+1113,Eve Davis,Office Supplies,Folders,South,New York,Home Office,897.9,15,103.44,0.0,2024-09-02,59.86
+1114,Bob Smith,Office Supplies,Tape,North,San Diego,Corporate,104.88,3,12.21,0.0,2024-05-20,34.96
+1115,Grace Wilson,Appliances,Vacuum Cleaner,Central,Philadelphia,Home Office,8179.0,20,1481.3,0.2,2024-08-08,408.95
+1116,Grace Wilson,Electronics,Phone,Central,Houston,Home Office,23648.1,15,3713.29,0.15,2024-08-20,1576.54
+1117,Frank Miller,Office Supplies,Tape,North,San Antonio,Corporate,351.09,9,95.39,0.0,2024-08-30,39.01
+1118,Bob Smith,Electronics,Phone,North,San Antonio,Consumer,17498.88,12,4315.51,0.0,2024-10-14,1458.24
+1119,Grace Wilson,Appliances,Rice Cooker,North,Philadelphia,Corporate,1360.82,2,242.93,0.05,2024-10-22,680.41
+1120,David Brown,Appliances,Air Purifier,South,San Diego,Home Office,1188.28,4,137.66,0.1,2024-05-22,297.07
+1121,Alice Johnson,Appliances,Air Purifier,West,San Jose,Home Office,13120.6,20,1336.68,0.05,2024-05-19,656.03
+1122,Carol White,Clothing,Hat,East,Chicago,Consumer,3705.38,19,501.96,0.0,2024-11-20,195.02
+1123,Grace Wilson,Electronics,Phone,Central,San Antonio,Consumer,10925.85,15,1749.43,0.1,2024-06-15,728.39
+1124,Carol White,Appliances,Vacuum Cleaner,North,Chicago,Consumer,2217.0,20,372.51,0.0,2024-12-04,110.85
+1125,Eve Davis,Office Supplies,Scissors,Central,San Antonio,Corporate,479.57,7,89.34,0.0,2024-02-26,68.51
+1126,Alice Johnson,Clothing,Sneakers,West,Phoenix,Home Office,1040.24,8,106.02,0.0,2024-06-03,130.03
+1127,Bob Smith,Furniture,Sofa,East,Philadelphia,Corporate,776.76,1,95.03,0.15,2024-07-13,776.76
+1128,Bob Smith,Appliances,Air Purifier,Central,Philadelphia,Home Office,7985.77,13,1669.46,0.0,2024-08-23,614.29
+1129,Grace Wilson,Electronics,Keyboard,Central,San Jose,Corporate,9082.5,14,812.27,0.15,2024-06-15,648.75
+1130,Bob Smith,Furniture,Shelf Unit,West,Philadelphia,Home Office,16900.24,14,3354.24,0.05,2024-07-24,1207.16
+1131,David Brown,Appliances,Blender,West,Philadelphia,Corporate,6193.55,11,1409.78,0.0,2024-02-28,563.05
+1132,Carol White,Appliances,Heater,South,Philadelphia,Corporate,1149.92,8,163.12,0.05,2024-11-04,143.74
+1133,Henry Moore,Furniture,Desk,South,San Diego,Home Office,20942.75,19,4528.38,0.2,2024-10-16,1102.25
+1134,Bob Smith,Appliances,Rice Cooker,East,San Diego,Consumer,5666.72,16,1610.08,0.05,2024-10-29,354.17
+1135,Henry Moore,Electronics,Keyboard,Central,Phoenix,Consumer,3874.35,15,1073.71,0.1,2024-02-09,258.29
+1136,Henry Moore,Electronics,Smartwatch,Central,San Antonio,Home Office,20124.61,19,4275.14,0.0,2024-10-19,1059.19
+1137,Carol White,Furniture,Table,Central,Dallas,Corporate,1437.3,2,447.05,0.1,2024-02-13,718.65
+1138,Henry Moore,Appliances,Coffee Maker,North,San Diego,Consumer,6869.7,17,1311.94,0.0,2024-05-24,404.1
+1139,Alice Johnson,Office Supplies,Tape,East,San Jose,Home Office,166.21,11,39.81,0.0,2024-07-16,15.11
+1140,Bob Smith,Clothing,Shoes,Central,Philadelphia,Consumer,3735.02,19,596.86,0.1,2024-12-01,196.58
+1141,Eve Davis,Office Supplies,Stapler,Central,Los Angeles,Home Office,705.42,18,192.56,0.1,2024-12-09,39.19
+1142,Alice Johnson,Appliances,Blender,West,Philadelphia,Home Office,3258.0,12,573.93,0.05,2024-09-05,271.5
+1143,Eve Davis,Furniture,Wardrobe,South,Los Angeles,Consumer,3158.16,4,838.44,0.0,2024-11-12,789.54
+1144,Carol White,Furniture,Shelf Unit,West,Chicago,Consumer,23264.2,20,6520.86,0.0,2024-01-23,1163.21
+1145,Eve Davis,Office Supplies,Marker Set,South,San Jose,Corporate,422.1,15,71.12,0.05,2024-08-28,28.14
+1146,Eve Davis,Furniture,Table,Central,San Diego,Corporate,10186.8,13,2957.55,0.15,2024-04-12,783.6
+1147,Frank Miller,Appliances,Coffee Maker,East,San Diego,Consumer,11866.68,18,2032.36,0.0,2024-03-23,659.26
+1148,Bob Smith,Clothing,Scarf,Central,San Antonio,Consumer,1876.32,8,561.69,0.1,2024-07-31,234.54
+1149,Grace Wilson,Electronics,Webcam,Central,Houston,Corporate,2343.33,3,421.03,0.0,2024-02-20,781.11
+1150,Henry Moore,Clothing,Dress,South,Phoenix,Consumer,1100.95,5,186.85,0.2,2024-01-03,220.19
+1151,Grace Wilson,Electronics,Laptop,East,Chicago,Consumer,5612.28,4,934.58,0.05,2024-01-25,1403.07
+1152,Bob Smith,Furniture,Lamp,Central,Los Angeles,Corporate,14399.36,16,3714.87,0.0,2024-10-21,899.96
+1153,Frank Miller,Furniture,Sofa,East,New York,Corporate,6940.96,8,1846.94,0.0,2024-02-13,867.62
+1154,Alice Johnson,Appliances,Rice Cooker,North,Dallas,Home Office,8079.11,13,2091.82,0.0,2024-07-10,621.47
+1155,David Brown,Clothing,Jacket,East,Philadelphia,Consumer,893.32,4,107.21,0.1,2024-06-29,223.33
+1156,Henry Moore,Appliances,Rice Cooker,South,San Diego,Home Office,3498.78,6,976.2,0.0,2024-08-22,583.13
+1157,Alice Johnson,Electronics,Headphones,South,Houston,Consumer,18114.03,11,5347.05,0.15,2024-10-05,1646.73
+1158,Eve Davis,Office Supplies,Binder,North,Houston,Home Office,921.84,12,291.72,0.0,2024-06-18,76.82
+1159,Henry Moore,Clothing,Shirt,East,San Antonio,Corporate,1509.04,13,338.1,0.0,2024-09-11,116.08
+1160,Bob Smith,Clothing,Gloves,East,San Antonio,Consumer,2539.74,14,600.31,0.0,2024-06-13,181.41
+1161,Eve Davis,Electronics,Phone,East,Phoenix,Home Office,17010.9,15,2048.32,0.15,2024-08-15,1134.06
+1162,Grace Wilson,Clothing,Scarf,North,Philadelphia,Home Office,1715.31,9,203.71,0.0,2024-11-22,190.59
+1163,Alice Johnson,Office Supplies,Marker Set,Central,Chicago,Home Office,378.85,5,32.94,0.2,2024-02-04,75.77
+1164,Alice Johnson,Furniture,Table,East,San Jose,Corporate,7005.2,20,1889.76,0.2,2024-07-09,350.26
+1165,Frank Miller,Office Supplies,Pen Set,Central,Dallas,Consumer,446.68,13,68.92,0.05,2024-02-28,34.36
+1166,Bob Smith,Electronics,Tablet,West,San Antonio,Home Office,12610.71,9,1550.03,0.2,2024-11-09,1401.19
+1167,Bob Smith,Clothing,Scarf,South,Chicago,Consumer,1122.3,15,313.63,0.2,2024-12-15,74.82
+1168,Eve Davis,Clothing,Hat,North,Dallas,Home Office,2431.4,10,725.59,0.0,2024-09-17,243.14
+1169,Henry Moore,Furniture,Desk,South,Houston,Consumer,607.51,1,118.57,0.1,2024-10-09,607.51
+1170,Grace Wilson,Furniture,Shelf Unit,North,Phoenix,Consumer,12989.76,16,3376.81,0.15,2024-02-07,811.86
+1171,Frank Miller,Furniture,Table,North,San Diego,Corporate,6243.35,5,1822.72,0.0,2024-03-07,1248.67
+1172,Carol White,Office Supplies,Folders,North,Dallas,Consumer,227.6,10,68.35,0.1,2024-04-25,22.76
+1173,David Brown,Clothing,Gloves,East,Phoenix,Consumer,1801.08,18,433.93,0.05,2024-02-17,100.06
+1174,Carol White,Appliances,Coffee Maker,Central,Chicago,Home Office,10535.8,20,2945.49,0.1,2024-10-15,526.79
+1175,Eve Davis,Electronics,Laptop,North,San Jose,Consumer,9721.53,7,2103.23,0.15,2024-01-16,1388.79
+1176,Henry Moore,Office Supplies,Folders,East,Phoenix,Home Office,578.88,8,85.79,0.15,2024-02-07,72.36
+1177,Henry Moore,Electronics,Tablet,West,San Diego,Corporate,5091.1,7,906.96,0.0,2024-06-12,727.3
+1178,Bob Smith,Clothing,Coat,South,Dallas,Corporate,1011.45,11,168.78,0.0,2024-05-06,91.95
+1179,Grace Wilson,Furniture,Desk,North,San Antonio,Corporate,10829.84,8,3285.44,0.0,2024-10-22,1353.73
+1180,Henry Moore,Clothing,Pants,South,Dallas,Corporate,4000.16,16,338.55,0.2,2024-07-20,250.01
+1181,Frank Miller,Appliances,Fan,South,San Jose,Consumer,222.68,2,44.43,0.2,2024-11-30,111.34
+1182,Grace Wilson,Office Supplies,Binder,Central,Los Angeles,Consumer,391.95,5,102.64,0.1,2024-07-06,78.39
+1183,David Brown,Electronics,Webcam,North,Dallas,Home Office,12690.0,12,2494.69,0.0,2024-08-18,1057.5
+1184,Bob Smith,Appliances,Electric Kettle,Central,San Jose,Home Office,3422.75,5,562.37,0.15,2024-06-22,684.55
+1185,Grace Wilson,Appliances,Rice Cooker,South,San Jose,Consumer,1784.32,17,239.56,0.0,2024-06-19,104.96
+1186,Carol White,Office Supplies,Folders,West,San Jose,Consumer,903.98,11,114.41,0.1,2024-11-11,82.18
+1187,Henry Moore,Clothing,Sneakers,East,Dallas,Home Office,2020.65,19,388.15,0.0,2024-12-10,106.35
+1188,Henry Moore,Electronics,Webcam,Central,New York,Corporate,15290.64,9,4072.39,0.05,2024-10-25,1698.96
+1189,Grace Wilson,Office Supplies,Stapler,Central,San Jose,Home Office,368.4,5,37.76,0.05,2024-12-24,73.68
+1190,Grace Wilson,Electronics,Monitor,North,Philadelphia,Corporate,4200.45,5,808.44,0.05,2024-11-09,840.09
+1191,Frank Miller,Office Supplies,Notebook,South,Houston,Home Office,811.52,16,247.72,0.1,2024-08-23,50.72
+1192,Henry Moore,Appliances,Rice Cooker,Central,Phoenix,Corporate,4714.85,7,1072.84,0.05,2024-04-25,673.55
+1193,Frank Miller,Clothing,Shoes,South,San Diego,Home Office,1896.0,16,309.71,0.05,2024-10-20,118.5
+1194,Eve Davis,Appliances,Toaster,West,Chicago,Corporate,516.66,2,96.4,0.0,2024-08-14,258.33
+1195,Eve Davis,Clothing,Scarf,South,Dallas,Consumer,3683.7,18,468.96,0.0,2024-10-27,204.65
+1196,David Brown,Furniture,Wardrobe,North,Dallas,Home Office,1800.72,8,279.45,0.15,2024-08-29,225.09
+1197,Grace Wilson,Electronics,Tablet,North,Chicago,Home Office,15040.8,16,4129.13,0.05,2024-05-27,940.05
+1198,David Brown,Clothing,Shoes,North,San Jose,Consumer,3873.42,18,1271.67,0.0,2024-03-30,215.19
+1199,Carol White,Office Supplies,Stapler,North,San Diego,Corporate,779.5,10,136.1,0.0,2024-11-04,77.95
+1200,Henry Moore,Electronics,Keyboard,East,Dallas,Corporate,7595.7,5,1022.13,0.2,2024-02-27,1519.14
